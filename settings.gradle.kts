@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "TugasProjekAkhir"
+rootProject.name = "TokoBeras"
 include(":app")
  
